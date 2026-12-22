@@ -172,3 +172,5 @@ This project is open-source and available under the **MIT License**.
 ## 📬 Contact Information
 
 For questions, support, or collaboration inquiries regarding this repository, please reach out to the project maintainer:
+
+- Maintainer Email: ankur.pawar@systango.com
